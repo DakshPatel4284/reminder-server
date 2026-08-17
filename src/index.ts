@@ -17,6 +17,6 @@ cron.schedule('*/5 * * * *', () => {
   });
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`reminder-server listening on port ${PORT}`);
 });
